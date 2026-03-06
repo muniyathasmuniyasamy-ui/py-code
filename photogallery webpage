@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>events</title>
+        <link rel="icon" href="img/date.png">
+
+    </head>
+    <body bgcolor="black" style ="color: white;">
+        <center>
+        <h1>upcoming events📆 </h1>
+        <p>dont's miss any of your important events.stay updated </p>
+        </center>
+        <hr>
+        <p>
+            Here are some photo gallery events happening in 2026:
+
+- *Photo Today - Chennai 2026*: A premier exhibition for photography, videography, and digital imaging professionals, happening from January 8-10, 2026, at Chennai Trade Centre Complex.
+- *India Photo Expo 2026*: A leading exhibition for photography, videography, and digital imaging, taking place from March 20-22, 2026, at Pragati Maidan, New Delhi.
+- *Image Today Asia Delhi 2026*: A 3-day exhibition showcasing photography and videography equipment, from April 10-12, 2026, at Bharat Mandapam, New Delhi.
+- *Republic Day Celebration 2026*: Photo galleries capturing the celebrations are available on the National Portal of India 
+        </p>
+        <center>
+        <img src="img/event1.png">
+        <h1>photo gallary</h1>
+        <h2>free entry| free food | pets are not allowed </h2>
+        <p>- India Photo Expo 2026: March 20-22, 2026, at Pragati Maidan, New Delhi, showcasing photography, videography, and digital imaging innovations.
+- Image Today Asia Delhi 2026: April 10-12, 2026, at Bharat Mandapam, New Delhi, featuring photography and videography equipment.
+- Photo Today - Chennai 2026: January 8-10, 2026, at Chennai Trade Centre Complex, showcasing photography and digital imaging technologies.
+- Grand Masters Show 2026: Until March 31, 2026, at Galleria VSB, Square One Mall, Saket, celebrating India's artistic legacy.
+</p>
+        </center>
+        <center>
+          <img src="img/event2.png" > 
+          <h1>
+            <a href="https://www.myntra.com/">fastion store</a>
+          </h1>
+          <h2>free entry| free food | pets are not allowed</h2>
+          <p>The standard chunk of lorem Ipsum used since the 1500s is reproducedbelow foe those interested.section 5.10.30 and 5.10.33 form "de finibus et malorum"by cicero are also reproduced on their exact original form accompanied by english version from the 2000 traslation by M.MUNIYADHAS</p>
+        </center>
+        <hr>
+        <center>
+        <h1>contact</h1>
+        <h2>+91 8148431703 | muniyathasmuniyasamy@gmail.com</h2>
+        <p>kannankovil street,vetrilaiyurani,sivakasi,626 128</p>
+        </center>
+    </body>
+</html>
